@@ -2,6 +2,7 @@
   "schema": 1,
   "characters": [
     { "id": "dafeiyu-q", "pack": "characters/dafeiyu-q/pack.json" },
-    { "id": "qianwen", "pack": "characters/qianwen/pack.json" }
+    { "id": "qianwen", "pack": "characters/qianwen/pack.json" },
+    { "id": "grok", "pack": "characters/grok/pack.json" }
   ]
 }
