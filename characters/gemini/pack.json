@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "gemini",
+  "creator": {
+    "name": "guxixi278",
+    "url": "https://github.com/guxixi278"
+  },
+  "order": 96,
+  "accent": "#8B5CF6",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.09,
+      "offsetY": 5.5
+    }
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "Gemini",
+      "studioTitle": "Gemini Studio",
+      "tagline": "蓝紫长发兽耳 · 异色瞳正常比例 · 26 件（NB3 逐层生成）",
+      "featureHint": "兽耳、星星发饰与大尾巴摆动",
+      "keywords": "Gemini gemini 兽耳 异色瞳 换角色"
+    },
+    "en": {
+      "name": "Gemini",
+      "studioTitle": "Gemini Studio",
+      "tagline": "Blue-violet hair, cat ears, heterochromia, normal proportions, 26 parts (NB3 layered)",
+      "featureHint": "Cat ears, star hairpin and big tail sway",
+      "keywords": "gemini cat ears heterochromia switch character"
+    }
+  }
+}

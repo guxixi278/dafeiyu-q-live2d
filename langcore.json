@@ -3,6 +3,7 @@
   "characters": [
     { "id": "dafeiyu-q", "pack": "characters/dafeiyu-q/pack.json" },
     { "id": "qianwen", "pack": "characters/qianwen/pack.json" },
-    { "id": "grok", "pack": "characters/grok/pack.json" }
+    { "id": "grok", "pack": "characters/grok/pack.json" },
+    { "id": "gemini", "pack": "characters/gemini/pack.json" }
   ]
 }
