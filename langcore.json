@@ -5,6 +5,7 @@
     { "id": "qianwen", "pack": "characters/qianwen/pack.json" },
     { "id": "grok", "pack": "characters/grok/pack.json" },
     { "id": "gemini", "pack": "characters/gemini/pack.json" },
-    { "id": "claude", "pack": "characters/claude/pack.json" }
+    { "id": "claude", "pack": "characters/claude/pack.json" },
+    { "id": "longniang", "pack": "characters/longniang/pack.json" }
   ]
 }
