@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "gemini-normal",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "canvasWidth": 1752,
   "canvasHeight": 2336,
   "headPivot": [
@@ -137,11 +137,33 @@
       "opacity": 1
     },
     {
+      "id": "collar_stand_star",
+      "name": "Stand Collar Star",
+      "nameZh": "高领立领菱形星饰",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        877,
+        473
+      ],
+      "meshCols": 12,
+      "meshRows": 6,
+      "src": "parts/collar_stand_star.png",
+      "bounds": {
+        "x": 822,
+        "y": 463,
+        "w": 110,
+        "h": 215
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
       "id": "nose",
       "name": "Nose",
       "nameZh": "鼻尖",
       "group": "face",
-      "zIndex": 5,
+      "zIndex": 6,
       "pivot": [
         873,
         390
@@ -163,7 +185,7 @@
       "name": "Eye R Sclera",
       "nameZh": "右眼白",
       "group": "face",
-      "zIndex": 6,
+      "zIndex": 7,
       "pivot": [
         816,
         362
@@ -185,7 +207,7 @@
       "name": "Eye L Sclera",
       "nameZh": "左眼白",
       "group": "face",
-      "zIndex": 7,
+      "zIndex": 8,
       "pivot": [
         938,
         361
@@ -207,7 +229,7 @@
       "name": "Eye R Iris",
       "nameZh": "右虹膜",
       "group": "face",
-      "zIndex": 8,
+      "zIndex": 9,
       "pivot": [
         820,
         362
@@ -229,7 +251,7 @@
       "name": "Eye L Iris",
       "nameZh": "左虹膜",
       "group": "face",
-      "zIndex": 9,
+      "zIndex": 10,
       "pivot": [
         934,
         361
@@ -251,7 +273,7 @@
       "name": "Eye R Highlight",
       "nameZh": "右眼高光",
       "group": "face",
-      "zIndex": 10,
+      "zIndex": 11,
       "pivot": [
         819,
         360
@@ -273,7 +295,7 @@
       "name": "Eye L Highlight",
       "nameZh": "左眼高光",
       "group": "face",
-      "zIndex": 11,
+      "zIndex": 12,
       "pivot": [
         931,
         359
@@ -295,7 +317,7 @@
       "name": "Eye R Lashes Lower",
       "nameZh": "右下睫毛",
       "group": "face",
-      "zIndex": 12,
+      "zIndex": 13,
       "pivot": [
         799,
         368
@@ -317,7 +339,7 @@
       "name": "Eye L Lashes Lower",
       "nameZh": "左下睫毛",
       "group": "face",
-      "zIndex": 13,
+      "zIndex": 14,
       "pivot": [
         955,
         368
@@ -339,7 +361,7 @@
       "name": "Eye R Lashes Upper",
       "nameZh": "右上睫毛",
       "group": "face",
-      "zIndex": 14,
+      "zIndex": 15,
       "pivot": [
         809,
         353
@@ -361,7 +383,7 @@
       "name": "Eye L Lashes Upper",
       "nameZh": "左上睫毛",
       "group": "face",
-      "zIndex": 15,
+      "zIndex": 16,
       "pivot": [
         945,
         351
@@ -383,7 +405,7 @@
       "name": "Eye R Closed",
       "nameZh": "右闭眼",
       "group": "face",
-      "zIndex": 16,
+      "zIndex": 17,
       "pivot": [
         809,
         359
@@ -405,7 +427,7 @@
       "name": "Eye L Closed",
       "nameZh": "左闭眼",
       "group": "face",
-      "zIndex": 17,
+      "zIndex": 18,
       "pivot": [
         942,
         359
@@ -427,7 +449,7 @@
       "name": "Mouth Open",
       "nameZh": "张口",
       "group": "face",
-      "zIndex": 18,
+      "zIndex": 19,
       "pivot": [
         876,
         430
@@ -449,7 +471,7 @@
       "name": "Mouth Pout",
       "nameZh": "嘟嘴",
       "group": "face",
-      "zIndex": 19,
+      "zIndex": 20,
       "pivot": [
         876,
         426
@@ -471,7 +493,7 @@
       "name": "Mouth Closed",
       "nameZh": "闭嘴微笑",
       "group": "face",
-      "zIndex": 20,
+      "zIndex": 21,
       "pivot": [
         877,
         426
@@ -493,7 +515,7 @@
       "name": "Brow R",
       "nameZh": "右眉",
       "group": "face",
-      "zIndex": 21,
+      "zIndex": 22,
       "pivot": [
         812,
         306
@@ -515,7 +537,7 @@
       "name": "Brow L",
       "nameZh": "左眉",
       "group": "face",
-      "zIndex": 22,
+      "zIndex": 23,
       "pivot": [
         938,
         305
@@ -537,7 +559,7 @@
       "name": "Hair Front",
       "nameZh": "刘海侧垂发与双丸子头",
       "group": "hair",
-      "zIndex": 23,
+      "zIndex": 24,
       "pivot": [
         877,
         200
@@ -559,7 +581,7 @@
       "name": "Cat Ear R",
       "nameZh": "右兽耳",
       "group": "accessory",
-      "zIndex": 24,
+      "zIndex": 25,
       "pivot": [
         735,
         200
@@ -581,7 +603,7 @@
       "name": "Cat Ear L",
       "nameZh": "左兽耳与星星发饰",
       "group": "accessory",
-      "zIndex": 25,
+      "zIndex": 26,
       "pivot": [
         1020,
         200
