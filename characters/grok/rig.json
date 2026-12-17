@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "grok-normal",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "canvasWidth": 1752,
   "canvasHeight": 2336,
   "headPivot": [
@@ -137,11 +137,33 @@
       "opacity": 1
     },
     {
+      "id": "collar_choker_bow",
+      "name": "Choker Bow",
+      "nameZh": "蕾丝choker蝴蝶结金环吊坠",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        865,
+        484
+      ],
+      "meshCols": 12,
+      "meshRows": 8,
+      "src": "parts/collar_choker_bow.png",
+      "bounds": {
+        "x": 757,
+        "y": 474,
+        "w": 223,
+        "h": 201
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
       "id": "nose",
       "name": "Nose",
       "nameZh": "鼻尖",
       "group": "face",
-      "zIndex": 5,
+      "zIndex": 6,
       "pivot": [
         866,
         400
@@ -163,7 +185,7 @@
       "name": "Eye R Sclera",
       "nameZh": "右眼白",
       "group": "face",
-      "zIndex": 6,
+      "zIndex": 7,
       "pivot": [
         803,
         370
@@ -185,7 +207,7 @@
       "name": "Eye L Sclera",
       "nameZh": "左眼白",
       "group": "face",
-      "zIndex": 7,
+      "zIndex": 8,
       "pivot": [
         928,
         367
@@ -207,7 +229,7 @@
       "name": "Eye R Iris",
       "nameZh": "右虹膜",
       "group": "face",
-      "zIndex": 8,
+      "zIndex": 9,
       "pivot": [
         808,
         370
@@ -229,7 +251,7 @@
       "name": "Eye L Iris",
       "nameZh": "左虹膜",
       "group": "face",
-      "zIndex": 9,
+      "zIndex": 10,
       "pivot": [
         924,
         367
@@ -251,7 +273,7 @@
       "name": "Eye R Highlight",
       "nameZh": "右眼高光",
       "group": "face",
-      "zIndex": 10,
+      "zIndex": 11,
       "pivot": [
         805,
         367
@@ -273,7 +295,7 @@
       "name": "Eye L Highlight",
       "nameZh": "左眼高光",
       "group": "face",
-      "zIndex": 11,
+      "zIndex": 12,
       "pivot": [
         918,
         364
@@ -295,7 +317,7 @@
       "name": "Eye R Lashes Lower",
       "nameZh": "右下睫毛",
       "group": "face",
-      "zIndex": 12,
+      "zIndex": 13,
       "pivot": [
         809,
         387
@@ -317,7 +339,7 @@
       "name": "Eye L Lashes Lower",
       "nameZh": "左下睫毛",
       "group": "face",
-      "zIndex": 13,
+      "zIndex": 14,
       "pivot": [
         926,
         385
@@ -339,7 +361,7 @@
       "name": "Eye R Lashes Upper",
       "nameZh": "右上睫毛",
       "group": "face",
-      "zIndex": 14,
+      "zIndex": 15,
       "pivot": [
         795,
         361
@@ -361,7 +383,7 @@
       "name": "Eye L Lashes Upper",
       "nameZh": "左上睫毛",
       "group": "face",
-      "zIndex": 15,
+      "zIndex": 16,
       "pivot": [
         934,
         355
@@ -383,7 +405,7 @@
       "name": "Eye R Closed",
       "nameZh": "右闭眼",
       "group": "face",
-      "zIndex": 16,
+      "zIndex": 17,
       "pivot": [
         795,
         361
@@ -405,7 +427,7 @@
       "name": "Eye L Closed",
       "nameZh": "左闭眼",
       "group": "face",
-      "zIndex": 17,
+      "zIndex": 18,
       "pivot": [
         933,
         360
@@ -427,7 +449,7 @@
       "name": "Mouth Open",
       "nameZh": "张口",
       "group": "face",
-      "zIndex": 18,
+      "zIndex": 19,
       "pivot": [
         866,
         438
@@ -449,7 +471,7 @@
       "name": "Mouth Pout",
       "nameZh": "嘟嘴",
       "group": "face",
-      "zIndex": 19,
+      "zIndex": 20,
       "pivot": [
         869,
         438
@@ -471,7 +493,7 @@
       "name": "Mouth Closed",
       "nameZh": "闭嘴微笑",
       "group": "face",
-      "zIndex": 20,
+      "zIndex": 21,
       "pivot": [
         866,
         441
@@ -493,7 +515,7 @@
       "name": "Brow R",
       "nameZh": "右眉",
       "group": "face",
-      "zIndex": 21,
+      "zIndex": 22,
       "pivot": [
         800,
         314
@@ -515,7 +537,7 @@
       "name": "Brow L",
       "nameZh": "左眉",
       "group": "face",
-      "zIndex": 22,
+      "zIndex": 23,
       "pivot": [
         932,
         311
@@ -537,7 +559,7 @@
       "name": "Hair Front",
       "nameZh": "刘海与侧垂发",
       "group": "hair",
-      "zIndex": 23,
+      "zIndex": 24,
       "pivot": [
         864,
         200
@@ -559,7 +581,7 @@
       "name": "Headwear",
       "nameZh": "月亮皇冠蝴蝶结与蝙蝠翼",
       "group": "accessory",
-      "zIndex": 24,
+      "zIndex": 25,
       "pivot": [
         864,
         180
